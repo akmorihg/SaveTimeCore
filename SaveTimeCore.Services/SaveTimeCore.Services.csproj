@@ -11,6 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
     <ProjectReference Include="..\SaveTimeCore.AbstractModels\SaveTimeCore.AbstractModels.csproj" />
   </ItemGroup>
 
